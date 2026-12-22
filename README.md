@@ -14,3 +14,4 @@ I build practical products, from UX design to working web apps.
 | [Sobuj Shathi – Smart Farming Assistant](https://github.com/rafidahammad/sobuj-shathi) | Interactive Figma prototype of a farming app: crop planning, crop health scanner, market & sell, equipment rental, AI farm assistant | Figma, Jira (Scrum) |
 
 ## GitHub stats
+![Rafids GitHub stats](https://github-readme-stats.vercel.app/api?username=rafidahammad&show_icons=true&hide_border=true)
