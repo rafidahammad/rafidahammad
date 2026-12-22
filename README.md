@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rafid Ahammad 👋
 
-<!--
-**rafidahammad/rafidahammad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Engineering student at **United International University (UIU)**, Dhaka.
+I build practical products, from UX design to working web apps.
 
-Here are some ideas to get you started:
+- 🌱 Currently working on **Sobuj Shathi**, a smart farming assistant for Bangladeshi farmers (team project)
+- 🛠️ Tech: PHP · JavaScript · CSS · SQL · Figma · Jira
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [UIU Library Management System](https://github.com/rafidahammad/uiu-library-management-system) | Web app for managing a university library's books, members and borrowing, runs on localhost | PHP, SQL, JavaScript, CSS |
+| [Sobuj Shathi – Smart Farming Assistant](https://github.com/rafidahammad/sobuj-shathi) | Interactive Figma prototype of a farming app: crop planning, crop health scanner, market & sell, equipment rental, AI farm assistant | Figma, Jira (Scrum) |
+
+## GitHub stats
